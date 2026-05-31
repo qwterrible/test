@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\pages\\adminpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\pages\\adminpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\pages\\userpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\pages\\userpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\pages\\userpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\pages\\userpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\pages\\loginpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\pages\\loginpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\classes\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\classes\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B38A50DB-60E2-427B-812E-D6F2458D0DA6}|validation\\validation.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\validation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B38A50DB-60E2-427B-812E-D6F2458D0DA6}|validation\\validation.csproj|solutionrelative:validation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B38A50DB-60E2-427B-812E-D6F2458D0DA6}|validation\\validation.csproj|c:\\users\\qwe\\desktop\\kaka\\ex\\validation\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{B38A50DB-60E2-427B-812E-D6F2458D0DA6}|validation\\validation.csproj|solutionrelative:validation\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{CF44CD2C-6D1B-4B83-82B9-24CEA3A53D56}|test\\test.csproj|solutionrelative:test\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "test\\Pages\\AdminPage.xaml",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "test\\Pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-29T15:35:57.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\validation\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "validation\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\validation\\MainWindow.xaml",
+              "RelativeToolTip": "validation\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-29T15:35:55.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppData.cs",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Classes\\AppData.cs",
+              "RelativeDocumentMoniker": "test\\Classes\\AppData.cs",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Classes\\AppData.cs",
+              "RelativeToolTip": "test\\Classes\\AppData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T10:46:51.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "test\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\MainWindow.xaml",
+              "RelativeToolTip": "test\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-31T10:46:26.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "test\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "test\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T10:39:27.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\UserPage.xaml.cs",
+              "RelativeDocumentMoniker": "test\\Pages\\UserPage.xaml.cs",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\UserPage.xaml.cs",
+              "RelativeToolTip": "test\\Pages\\UserPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T10:39:02.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserPage.xaml",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\UserPage.xaml",
+              "RelativeDocumentMoniker": "test\\Pages\\UserPage.xaml",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\UserPage.xaml",
+              "RelativeToolTip": "test\\Pages\\UserPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-31T10:37:43.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "test\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "test\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:53:38.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\validation\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "validation\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\validation\\MainWindow.xaml.cs",
+              "RelativeToolTip": "validation\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T11:05:58.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "test\\Models\\Model1.edmx",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "test\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-31T10:57:16.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "test\\Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\qwe\\Desktop\\kaka\\ex\\test\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "test\\Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-31T10:29:12.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

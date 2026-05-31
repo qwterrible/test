@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="test/test.csproj" Id="cf44cd2c-6d1b-4b83-82b9-24cea3a53d56" />
+  <Project Path="validation/validation.csproj" Id="b38a50db-60e2-427b-812e-d6f2458d0da6" />
+</Solution>
